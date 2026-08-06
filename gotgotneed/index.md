@@ -1,40 +1,87 @@
-# Privacy Policy for GotGotNeed
+# Privacy Policy — GotGot
 
-**Last Updated:** 31st July 2026
+**Effective date:** 6 August 2026
+**App:** GotGot (iOS & Android)
+**Developer:** Vane
+**Published at:** https://vaneappdev-eng.github.io/privacy/gotgotneed/ (source: `vaneappdev-eng/privacy` repo, `gotgotneed/index.md`)
 
-GotGotNeed ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we handle information when you use the GotGotNeed Android application.
+> This file is the internal source-of-truth copy. The live policy the App Store and Google Play
+> listings point at is the URL above; keep the two in step when either changes. (The URL path keeps
+> the `gotgotneed` slug — an identifier, unchanged by the visible GotGot rebrand, like the app's
+> bundle id / package name.)
 
-## 1. Information Collection and Storage
-GotGotNeed is designed with a "privacy-by-default" architecture.
-* **Local Storage:** All data you create in GotGotNeed—including your collection progress ("Got" stickers), your spares ("Dups"), the collections you create, and the swaps you agree—is stored locally on your individual device using a secure, on-device database.
-* **No Server Collection:** We do not operate external servers, and we do not collect, upload, transmit, or store any of your personal data or application data on any remote servers.
+## The short version
 
-## 2. Information Sharing and Disclosure
-Because your data never leaves your device, we do not sell, trade, rent, or share your personal data with any third parties, advertisers, or data brokers.
+GotGot does **not** collect, transmit, or share any personal data. The app has no
+user accounts, no servers, no analytics, no advertising, and no third-party trackers.
+Everything you do in the app stays on your device.
 
-## 3. Data Retention and Deletion
-You retain absolute control over your data. All data remains on your device until:
-* You manually delete collections or clear your swap history within the app.
-* You clear the app storage/cache via your Android system settings.
-* You uninstall the GotGotNeed application from your device, which automatically removes the local database.
+## What the app stores (on your device only)
 
-## 4. Permissions
-GotGotNeed may request certain on-device permissions to function effectively:
-* **Camera:** used only to scan a swapping partner's QR code, and only when you open the scanner. Camera images are processed on your device to read the code and are never stored, saved to your photo library, or transmitted anywhere. You can decline this permission and still use every other part of the app.
+To do its job, the app saves the following **locally on your device**, in its own private
+storage:
 
-These permissions are used exclusively to power the app's features on your phone and are never used to harvest data.
+- Your collection progress — which stickers you have ("Got") and how many spares ("Dups").
+- The collections (albums) you have created and their settings.
+- A record of swaps you have agreed, so the app can update your tallies.
 
-## 5. Purchases
-Optional collection blueprints can be purchased inside the app. All payments are handled by Google Play—we never see or store your card, billing address, or any payment details. We receive from Google only a confirmation of whether a blueprint has been purchased, used solely to unlock that content on your device. Purchases are governed by Google Play's Terms of Service and Google's Privacy Policy.
+This information never leaves your device. It is not uploaded anywhere, and we cannot see
+it. It is not linked to your identity, because the app never asks who you are.
 
-## 6. Compliance with Laws (UK GDPR / GDPR)
-As a UK-based application that stores data exclusively on the user's own device, we fully respect your rights to data ownership, access, and erasure under the UK General Data Protection Regulation (UK GDPR) and Data Protection Act 2018. Because we cannot access your data, your right to access or delete it is exercised directly by you through the application.
+## Camera
 
-## 7. Children's Privacy
-GotGotNeed is suitable for children and is designed with them in mind. The app does not knowingly collect personal information from anyone, including children under 13 (or the equivalent minimum age in your country). There are no advertisements, no data collection, and no communication features that send information off the device. Purchases are made through Google Play, where a parent or guardian can manage spending controls.
+The app uses your device camera **only** to scan a swapping partner's QR code, and only
+when you open the scanner. Camera images are processed on your device to read the QR code
+and are **not** stored, saved to your photo library, or transmitted anywhere. You can
+decline the camera permission and still use every other part of the app; you simply won't
+be able to scan a partner's code with the camera.
 
-## 8. Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. Any changes will be reflected by updating the "Last Updated" date at the top of this page.
+## Purchases
 
-## 9. Contact Us
-If you have any questions about this Privacy Policy, you can contact us at: vane.app.dev@gmail.com
+Optional collection blueprints can be purchased inside the app. **All payments are handled by
+the app store you installed from** — the **App Store** (Apple) on iOS or **Google Play** on
+Android. The app never sees or stores your card, billing address, or any payment details. Your
+purchase is governed by that store's terms — Apple's
+[Apple Media Services Terms](https://www.apple.com/legal/internet-services/itunes/) and
+[Privacy Policy](https://www.apple.com/legal/privacy/), or
+[Google Play's Terms of Service](https://play.google.com/about/play-terms/) and
+[Google's Privacy Policy](https://policies.google.com/privacy). We only receive from the store
+a yes/no signal about whether a blueprint has been purchased, which is used solely to unlock
+that content on your device.
+
+## Data we share
+
+None. We do not sell, rent, or share any data with anyone, because we do not collect any.
+
+## Data retention and deletion
+
+Because all data lives only on your device, you are always in control of it:
+
+- Use the app's own delete options to remove collections or clear swap history.
+- Uninstalling the app permanently removes all of its data from your device.
+
+There is nothing for us to delete on your behalf, because we hold none of your data.
+
+## Children's privacy
+
+GotGot is suitable for children and is designed with them in mind. The app does **not**
+knowingly collect personal information from anyone, including children under 13 (or the
+equivalent minimum age in your country). There are no ads, no data collection, and no
+communication features that send information off the device. Purchases are made through the
+App Store or Google Play, where a parent or guardian can manage spending controls.
+
+## Your rights
+
+Under the UK GDPR, the EU GDPR, and similar laws, you have rights over your personal data.
+Because GotGot processes no personal data about you, there is no personal data for us to
+access, correct, export, or erase. If you have any questions about this, contact us below.
+
+## Changes to this policy
+
+If the app's data practices ever change, we will update this policy and revise the effective
+date above. Material changes will be reflected in the app's App Store and Google Play listings.
+
+## Contact
+
+Questions about privacy or this policy:
+**Vane** — vane.app.dev@gmail.com
