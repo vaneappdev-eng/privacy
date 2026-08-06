@@ -3,12 +3,6 @@
 **Effective date:** 6 August 2026
 **App:** GotGot (iOS & Android)
 **Developer:** Vane
-**Published at:** https://vaneappdev-eng.github.io/privacy/gotgotneed/ (source: `vaneappdev-eng/privacy` repo, `gotgotneed/index.md`)
-
-> This file is the internal source-of-truth copy. The live policy the App Store and Google Play
-> listings point at is the URL above; keep the two in step when either changes. (The URL path keeps
-> the `gotgotneed` slug — an identifier, unchanged by the visible GotGot rebrand, like the app's
-> bundle id / package name.)
 
 ## The short version
 
